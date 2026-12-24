@@ -26,6 +26,7 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+<div class="top">
 <header class="site-header">
   <a class="brand" href="{{ get_url(path='/') }}"{% if current_path is defined and current_path == "/" %} aria-current="page"{% endif %}><img src="{{ get_url(path='favicon.svg') }}" width="36" height="36" alt="">{{ config.extra.name }}</a>
   <nav aria-label="Main">
@@ -44,6 +45,7 @@
   <svg width="1121" height="46"><defs><pattern id="ticks" width="96" height="46" patternUnits="userSpaceOnUse"><path d="M.5 0v20M48.5 0v13M12.5 0v7M24.5 0v7M36.5 0v7M60.5 0v7M72.5 0v7M84.5 0v7" stroke="currentColor" fill="none"/></pattern></defs><rect width="1121" height="46" fill="url(#ticks)"/><g fill="currentColor" font-size="13">{% for n in [0,1,2,3,4,5,6,7,8,9,10,11] %}<text x="{{ n * 96 + 6 }}" y="21">{{ n }}</text>{% endfor %}</g></svg>
   <span class="marker left"></span><span class="marker right"></span>
 </div></div>
+</div>
 <main id="main">
 {% block main %}{% endblock main %}
 </main>

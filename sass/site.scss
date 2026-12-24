@@ -29,9 +29,16 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 700; text-wrap: balance; }
 h1 { margin: 0; font-size: clamp(2.25rem, 4.1vw, 3.5rem); line-height: 1.08; letter-spacing: -.015em; }
 h2 { margin: 0; font-size: clamp(1.75rem, 3.4vw, 2.625rem); line-height: 1.15; max-width: 18em; }
 img { max-width: 100%; height: auto; }
-.skip { position: absolute; left: -999px; &:focus { left: 1rem; top: 1rem; z-index: 2; padding: .6rem 1rem; background: var(--paper); } }
+.skip { position: absolute; left: -999px; &:focus { left: 1rem; top: 1rem; z-index: 3; padding: .6rem 1rem; background: var(--paper); } }
 .hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
+// The menu and the ruler stay in sight, as in the app, where the window has room for them: wide enough for the menu
+// on one line, high enough to leave the page most of it. In rem, so that they give way when someone enlarges the text.
+.top { background: var(--desk); }
+@media screen and (min-width: 50rem) and (min-height: 40rem) {
+  .top { position: sticky; top: 0; z-index: 2; }
+  html { scroll-padding-top: 9rem; }
+}
 .site-header {
   max-width: 1120px; margin: 0 auto; padding: 14px 20px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 28px;
   @media (min-width: 1160px) { padding-inline: 0; }
