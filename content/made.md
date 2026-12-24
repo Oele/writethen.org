@@ -3,7 +3,7 @@ title = "How it is made"
 description = "WriteThen is made by watching the original WriteNow at work, with none of its code or artwork."
 
 [extra]
-lede = "WriteNow is no longer made, and it does not run on the computers of today. WriteThen does what it did, as a new program."
+lede = "WriteNow is no longer made, and it does not run on the computers of today without an emulator. WriteThen does what it did, as a new program."
 +++
 ## Observe
 
@@ -13,7 +13,7 @@ To learn how a WriteNow document is built, the scripts save documents that diffe
 
 ## Write it down
 
-What WriteNow does is described in [the specification](https://github.com/Oele/writethen/tree/main/spec): menus, typing, the ruler, line breaks, tables, printing and more. Each statement points to an [experiment](https://github.com/Oele/writethen/tree/main/experiments) that anyone with the same setup can run again.
+What WriteNow does is described in [the specification](https://github.com/Oele/writethen/tree/main/spec): menus, typing, the ruler, line breaks, tables, printing and more. It names the [experiments](https://github.com/Oele/writethen/tree/main/experiments) behind what it says, and anyone with the same setup can run those again.
 
 ## Make it anew
 

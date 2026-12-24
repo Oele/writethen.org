@@ -9,7 +9,7 @@ text = "It has the margins, four kinds of tab, and dots to fill the room before 
 [[extra.samples]]
 picture = "table"
 title = "Tables with their own tools."
-text = "Add, remove and merge rows, columns and cells from a small column of buttons."
+text = "Add and remove rows and columns, and split or join cells, from a small column of buttons."
 
 [[extra.samples]]
 picture = "note"

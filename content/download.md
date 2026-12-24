@@ -10,11 +10,11 @@ lede = "Every version here is an early one, made anew after each change that pas
 name = "In the browser"
 needs = "Nothing to install"
 links = [{ name = "Open WriteThen", url = "https://oele.github.io/writethen/" }]
-text = "It also works without a network once you have used it. A page cannot write over a file, so each Save gives you a new copy among your downloads. In Chrome and Edge, also on a Chromebook, you can install the page with the sign in the address bar; it then has a window of its own."
+text = "It also works without a network once you have used it. A page cannot write over a file, so each Save gives you a new copy among your downloads. In Chrome and Edge you can install the page with the sign in the address bar; it then has a window of its own."
 
 [[extra.platforms]]
 name = "Mac"
-needs = "macOS 13 or later"
+needs = "macOS 13 or later, on Apple or Intel processors"
 links = [{ name = "Download for Mac", file = "WriteThen.zip" }]
 text = "It has no Apple developer signature yet. Open it once, then choose *Open Anyway* in System Settings, under Privacy & Security."
 
@@ -22,12 +22,12 @@ text = "It has no Apple developer signature yet. Open it once, then choose *Open
 name = "Windows"
 needs = "Windows 10 or 11, 64-bit Intel or AMD"
 links = [{ name = "Download the installer", file = "WriteThen-windows-x64-setup.exe" }, { name = "Zip, no installation", file = "WriteThen-windows-x64.zip" }]
-text = "The installer needs no administrator. WriteThen is not signed, so Windows warns you the first time: choose *More info*, then *Run anyway*."
+text = "The installer needs no administrator. WriteThen is not signed, so Windows warns you the first time: choose *More info*, then *Run anyway*. So far it is tested automatically on Windows Server 2025, and not yet on an ordinary computer with Windows 10 or 11."
 
 [[extra.platforms]]
 name = "Linux"
-needs = "Ubuntu 22.04, Debian 12 or later, or any system with Flatpak; 64-bit Intel or AMD"
+needs = "Ubuntu 22.04 or later, Debian 12 or later, or any system with Flatpak; 64-bit Intel or AMD"
 links = [{ name = "Download the .deb", file = "WriteThen-amd64.deb" }, { name = "Flatpak", file = "WriteThen.flatpak" }]
-text = "Open the .deb with your software centre, or install it with `sudo apt install ./WriteThen-amd64.deb`. For the other, use `flatpak install ./WriteThen.flatpak`; that one sees only the files that you choose, open or drop."
+text = "Open the .deb with your software centre, or install it with `sudo apt install ./WriteThen-amd64.deb`. For the other, use `flatpak install ./WriteThen.flatpak`; that one gets GNOME’s libraries from Flathub if they are not there yet, and sees only the files that you choose, open or drop."
 +++
 All files are on [the preview release](https://github.com/Oele/writethen/releases/tag/preview) on GitHub. To build WriteThen yourself, follow [the instructions in the source](https://github.com/Oele/writethen#try-it).
