@@ -1,0 +1,37 @@
++++
+title = "Open your old documents"
+description = "WriteThen opens documents of WriteNow 1 to 4 and of MacWrite, and saves them as WriteNow, RTF or text."
+
+[extra]
+lede = "Letters, theses and stories from a Macintosh of the 1980s or 1990s can be read, changed and printed again."
++++
+## Try it with one document
+
+1. [Open WriteThen in the browser](https://oele.github.io/writethen/), or [download it](@/download.md). In the browser too, the document stays on your computer: nothing is sent anywhere.
+2. Choose **File ▸ Open…** and pick the file. Files from an old Macintosh often have no ending like *.wn*, and your computer may not know what they are. WriteThen looks at what is in the file, not at its name.
+3. Choose **File ▸ Save As…** and save it as WriteNow to go on with it in WriteThen, or as RTF for another word processor.
+
+A WriteNow 4 document opens as it is. Anything older, or of another kind, opens as a new document, and the old file stays what it was.
+
+## What it opens
+
+- Documents of **WriteNow**, from the first version to version 4
+- Documents of **MacWrite**, but not of MacWrite II
+- **RTF**, which nearly every word processor can write
+- **Plain text**
+
+It does not open the documents of MacWrite II, Microsoft Word, Microsoft Works or WordPerfect. Let another program turn those into RTF first.
+
+## What may look different
+
+**Lines can end elsewhere.** Computers of today have other fonts, or other versions of them. WriteThen sets the letters so that the lines come close, but about one line in four still ends at another word. Look at the page breaks before you print.
+
+**Ornaments in lines.** Some fills for horizontal lines were WriteNow’s own artwork, so WriteThen does not offer them. A document that has one still shows it.
+
+**Damaged files.** Copies made by way of old disks or e-mail are sometimes damaged. WriteThen then shows what it can read, or says that it cannot open the file.
+
+## Back to an old Macintosh
+
+WriteThen saves WriteNow 4 documents, which WriteNow 4 itself opens. For older machines it saves as WriteNow 2.2 and as MacWrite, with what those can hold. Characters that the old Macintosh did not have, such as ł or an emoji, show there as question marks.
+
+More is in the guide, under [Files and formats](https://oele.github.io/writethen/guide/files.html) and [If you knew WriteNow](https://oele.github.io/writethen/guide/writenow.html).

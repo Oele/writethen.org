@@ -1,0 +1,6 @@
+public/
+# Made at build time by scripts/import-writethen.py from Oele/writethen
+data/
+static/app/
+static/favicon.svg
+_writethen/

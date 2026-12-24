@@ -1,0 +1,27 @@
+base_url = "https://writethen.org"
+title = "WriteThen · A word processor that works like WriteNow"
+description = "WriteThen is an open-source word processor for the Mac, Windows, Linux and the browser. It works like WriteNow for the classic Macintosh and opens its documents."
+default_language = "en"
+compile_sass = true
+build_search_index = false
+generate_feeds = false
+
+[markdown]
+smart_punctuation = true
+
+[slugify]
+anchors = "on"
+
+[extra]
+name = "WriteThen"
+app = "https://oele.github.io/writethen/"
+guide = "https://oele.github.io/writethen/guide/"
+source = "https://github.com/Oele/writethen"
+downloads = "https://github.com/Oele/writethen/releases/download/preview"
+nav = [
+  { name = "Download", url = "/download/" },
+  { name = "Old documents", url = "/old-documents/" },
+  { name = "Features", url = "/features/" },
+  { name = "Guide", url = "https://oele.github.io/writethen/guide/" },
+  { name = "How it is made", url = "/made/" },
+]

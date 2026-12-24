@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+{% block main %}
+{% set pictures = load_data(path="data/pictures.json") %}
+<section class="sheet hero">
+  <h1>Write the way WriteNow did, on the computer you have now.<span class="caret" aria-hidden="true"></span></h1>
+  <p class="lede">WriteThen is an open-source word processor for the Mac, Windows, Linux and the browser. It works like WriteNow, the small, quick and calm word processor of the classic Macintosh, and it opens WriteNow’s documents.</p>
+  <p class="buttons"><a class="button" href="{{ config.extra.app }}">Start writing in the browser</a> <a class="button plain" href="{{ get_url(path='/download/', trailing_slash=true) }}">Download the application</a></p>
+  <p class="aside">Nothing you write is sent anywhere. WriteThen is still young, so keep copies of documents you care about.</p>
+  <form class="looks">
+    <fieldset>
+      <legend>One program, with two looks to choose from.</legend>
+      <input type="radio" name="look" id="look-modern" checked><label for="look-modern">Modern</label>
+      <input type="radio" name="look" id="look-classic"><label for="look-classic">Classic</label>
+    </fieldset>
+    {% for look in ["window", "classic"] %}
+    <img class="{{ look }}" src="{{ get_url(path='app/' ~ look ~ '.png') }}" width="{{ pictures[look].width }}" height="{{ pictures[look].height }}" alt="{{ pictures[look].alt }}">
+    {% endfor %}
+  </form>
+</section>
+
+<section class="sheet">
+  <h2>Your old WriteNow documents open again</h2>
+  <div class="two">
+    <div class="text">
+      <p>WriteThen reads documents from the first version of WriteNow to version 4. It looks at what is in a file and not at its name, so a file from an old disk needs no ending like .wn.</p>
+      <p>It saves WriteNow documents too, and WriteNow 4 itself opens those.</p>
+      <p><a href="{{ get_url(path='/old-documents/', trailing_slash=true) }}">More about old documents</a></p>
+    </div>
+    <dl class="facts">
+      <div><dt>Opens</dt><dd>WriteNow 1 to 4, MacWrite, RTF, plain text</dd></div>
+      <div><dt>Saves</dt><dd>WriteNow 4 and 2.2, MacWrite, RTF, plain text</dd></div>
+      <div><dt>Not</dt><dd>MacWrite II, Word, Works and WordPerfect. Let another program save those as RTF first.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="sheet">
+  <h2>For letters, reports, stories and all else that ends up on pages</h2>
+  <div class="samples">
+    {% for sample in section.extra.samples %}
+    <figure><img src="{{ get_url(path='app/' ~ sample.picture ~ '.png') }}" width="{{ pictures[sample.picture].width }}" height="{{ pictures[sample.picture].height }}" alt="{{ pictures[sample.picture].alt }}" loading="lazy"><figcaption><strong>{{ sample.title }}</strong> {{ sample.text }}</figcaption></figure>
+    {% endfor %}
+  </div>
+  <p>There are also styles, pictures, mail merge, find and replace, an English spelling check and a print preview. <a href="{{ get_url(path='/features/', trailing_slash=true) }}">See what works on each platform</a></p>
+</section>
+
+<section class="sheet">
+  <h2>Made by watching, not by copying</h2>
+  <ol class="steps">
+    <li><h3>1. Observe</h3><p>The original WriteNow runs in an emulated Macintosh. Scripts use its mouse and keyboard and record what it does.</p></li>
+    <li><h3>2. Write it down</h3><p>Every statement about how WriteNow behaves points to an experiment that can be run again.</p></li>
+    <li><h3>3. Make it anew</h3><p>WriteThen’s own code is written to do the same. Where it differs on purpose, a public list says how.</p></li>
+  </ol>
+  <p class="text">Nobody took WriteNow’s program apart, and WriteThen has none of its code, pictures, fonts or manuals. <a href="{{ get_url(path='/made/', trailing_slash=true) }}">How it is made</a></p>
+</section>
+{% endblock main %}
