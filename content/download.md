@@ -16,13 +16,13 @@ text = "It also works without a network once you have used it. A page cannot wri
 name = "Mac"
 needs = "macOS 13 or later, on Apple or Intel processors"
 links = [{ name = "Download for Mac", file = "WriteThen.zip" }]
-text = "It has no Apple developer signature yet. Open it once, then choose *Open Anyway* in System Settings, under Privacy & Security."
+text = "WriteThen is signed, and Apple has checked it for harmful software. The first time, macOS only asks whether you want to open a program from the internet: choose *Open*."
 
 [[extra.platforms]]
 name = "Windows"
 needs = "Windows 10 or 11, 64-bit Intel or AMD"
 links = [{ name = "Download the installer", file = "WriteThen-windows-x64-setup.exe" }, { name = "Zip, no installation", file = "WriteThen-windows-x64.zip" }]
-text = "The installer needs no administrator. WriteThen is not signed, so Windows warns you the first time: choose *More info*, then *Run anyway*. So far it is tested automatically on Windows Server 2025, and not yet on an ordinary computer with Windows 10 or 11."
+text = "The installer needs no administrator. WriteThen is not signed for Windows, which therefore warns you the first time: choose *More info*, then *Run anyway*. So far it is tested automatically on Windows Server 2025, and not yet on an ordinary computer with Windows 10 or 11."
 
 [[extra.platforms]]
 name = "Linux"

@@ -17,13 +17,13 @@ text = "Als je het één keer hebt gebruikt, werkt het ook zonder internet. Een 
 name = "Mac"
 needs = "macOS 13 of nieuwer, met een Apple- of Intel-processor"
 links = [{ name = "Download voor de Mac", file = "WriteThen.zip" }]
-text = "WriteThen heeft nog geen handtekening van een Apple-ontwikkelaar, dus de Mac houdt het de eerste keer tegen. Open het één keer en kies daarna *Open toch* in Systeeminstellingen, onder Privacy en beveiliging."
+text = "WriteThen is ondertekend, en Apple heeft het gecontroleerd op schadelijke software. De eerste keer vraagt macOS alleen of je een programma van internet wilt openen. Kies dan *Open*."
 
 [[extra.platforms]]
 name = "Windows"
 needs = "Windows 10 of 11, 64-bits Intel of AMD"
 links = [{ name = "Download het installatieprogramma", file = "WriteThen-windows-x64-setup.exe" }, { name = "Zip, zonder installatie", file = "WriteThen-windows-x64.zip" }]
-text = "Je hebt geen beheerder nodig om het te installeren. WriteThen is niet ondertekend, dus Windows waarschuwt je de eerste keer. Kies dan *Meer informatie* en daarna *Toch uitvoeren*. Het is tot nu toe automatisch getest op Windows Server 2025, en nog niet op een gewone computer met Windows 10 of 11."
+text = "Je hebt geen beheerder nodig om het te installeren. Voor Windows is WriteThen nog niet ondertekend, dus je krijgt de eerste keer een waarschuwing. Kies dan *Meer informatie* en daarna *Toch uitvoeren*. Het is tot nu toe automatisch getest op Windows Server 2025, en nog niet op een gewone computer met Windows 10 of 11."
 
 [[extra.platforms]]
 name = "Linux"
