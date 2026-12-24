@@ -24,7 +24,7 @@ Waar WriteNow een document beschadigde of vastliep, doet WriteThen bewust iets a
 
 ## Wat het niet gebruikt
 
-Niemand heeft het programma WriteNow uit elkaar gehaald om te zien hoe het werkt. In WriteThen zit geen code, pictogram, lettertype, woordenboek, helptekst, handleiding of schermafbeelding van het origineel. Die regels [staan op papier](https://github.com/Oele/writethen/blob/main/docs/ground-rules.md) en gelden voor iedereen die eraan werkt.
+Niemand heeft het programma WriteNow uit elkaar gehaald om te zien hoe het werkt. In WriteThen zit geen code, pictogram, lettertype, woordenboek, helptekst, handleiding of schermafbeelding van het origineel. Die regels zijn [openbaar](https://github.com/Oele/writethen/blob/main/docs/ground-rules.md) en gelden voor iedereen die eraan werkt.
 
 WriteThen is een zelfstandig project. De makers en rechthebbenden van WriteNow hebben er niets mee te maken en hebben het niet goedgekeurd. De naam WriteNow staat hier alleen om te zeggen op welk programma WriteThen lijkt.
 
