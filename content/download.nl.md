@@ -5,7 +5,7 @@ template = "download.html"
 slug = "download"
 
 [extra]
-lede = "Alle versies hier zijn vroege versies. Na elke wijziging die de tests doorstaat, komt er een nieuwe. Bewaar kopieën van documenten die belangrijk voor je zijn. Het programma zelf is nu nog Engels."
+lede = "Alle versies hier zijn vroege versies. Na elke wijziging die de tests doorstaat, komt er een nieuwe. Bewaar kopieën van documenten die belangrijk voor je zijn. WriteThen volgt de taal van je computer: Nederlands of Engels."
 
 [[extra.platforms]]
 name = "In de browser"

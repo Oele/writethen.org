@@ -10,8 +10,8 @@
   <form class="looks">
     <fieldset>
       <legend>{{ e.looks }}</legend>
-      <input type="radio" name="look" id="look-modern" checked><label for="look-modern">Modern</label>
-      <input type="radio" name="look" id="look-classic"><label for="look-classic">Classic</label>
+      <input type="radio" name="look" id="look-modern" checked><label for="look-modern">{{ e.modern }}</label>
+      <input type="radio" name="look" id="look-classic"><label for="look-classic">{{ e.classic }}</label>
     </fieldset>
     {% for look in ["window", "classic"] %}
     <img class="{{ look }}" src="{{ get_url(path='app/' ~ look ~ '.png') }}" width="{{ pictures[look].width }}" height="{{ pictures[look].height }}" alt="{% if e.alts is defined %}{{ e.alts[look] }}{% else %}{{ pictures[look].alt }}{% endif %}">

@@ -4,7 +4,7 @@ description = "WriteThen in the browser and as an application for the Mac, Windo
 template = "download.html"
 
 [extra]
-lede = "Every version here is an early one, made anew after each change that passes the tests. Keep copies of documents you care about."
+lede = "Every version here is an early one, made anew after each change that passes the tests. Keep copies of documents you care about. WriteThen follows the language of your computer: English or Dutch."
 
 [[extra.platforms]]
 name = "In the browser"

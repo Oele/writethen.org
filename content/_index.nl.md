@@ -6,8 +6,10 @@ headline = "Schrijven zoals met WriteNow, op de computer van nu."
 lede = "WriteThen is een gratis opensource-tekstverwerker voor de Mac, Windows, Linux en de browser. Het werkt zoals WriteNow, de kleine, snelle en rustige tekstverwerker van de klassieke Macintosh, en het opent de documenten die je daarmee hebt gemaakt."
 start = "Begin met schrijven in de browser"
 download = "Download het programma"
-aside = "Wat je schrijft, wordt nergens heen gestuurd. WriteThen is nog jong, dus bewaar kopieën van documenten die belangrijk voor je zijn. Het programma en de handleiding zijn nu nog Engels. Aan een Nederlandse versie wordt gewerkt."
-looks = "Eén programma, met twee uiterlijken om uit te kiezen. Je wisselt rechtsboven in het venster, naast de zoom."
+aside = "Wat je schrijft, wordt nergens heen gestuurd. WriteThen is nog jong, dus bewaar kopieën van documenten die belangrijk voor je zijn. Het programma spreekt Nederlands. De handleiding, de spellingcontrole en de afbeeldingen hieronder zijn nu nog Engels."
+looks = "WriteThen kan eruitzien en werken als een programma van nu, of als een programma uit 1990. Je wisselt rechtsboven in het venster."
+modern = "Modern"
+classic = "Klassiek"
 
 # The guide describes the pictures in English only; these say the same in Dutch.
 [extra.alts]

@@ -19,7 +19,7 @@ What WriteNow does is described in [the specification](https://github.com/Oele/w
 
 WriteThen’s core is written in Rust and is the same everywhere. The recorded sessions are played again in it, and the result has to match what WriteNow made of them. The Mac has an application of its own in Swift; in the browser, on Windows and on Linux the core runs in a web page.
 
-Where WriteNow damaged a document or stopped working, WriteThen does something else on purpose. [The list of differences](https://github.com/Oele/writethen/blob/main/docs/deviations.md) names each case.
+Where WriteNow damaged a document or stopped working, WriteThen does something else on purpose. [The list of differences](https://github.com/Oele/writethen/blob/main/docs/deviations.md) names each case. In Modern it also has the undo, the keys and the search of today’s programs. Classic keeps to those of WriteNow.
 
 ## What it does not use
 

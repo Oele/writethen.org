@@ -20,7 +20,7 @@ Wat WriteNow doet, staat in [de specificatie](https://github.com/Oele/writethen/
 
 De kern van WriteThen is geschreven in Rust en is overal gelijk. De vastgelegde sessies worden daarin opnieuw afgespeeld, en de uitkomst moet kloppen met wat WriteNow ervan maakte. De Mac heeft een eigen programma in Swift. In de browser, op Windows en op Linux draait de kern in een webpagina.
 
-Waar WriteNow een document beschadigde of vastliep, doet WriteThen bewust iets anders. [De lijst met verschillen](https://github.com/Oele/writethen/blob/main/docs/deviations.md) noemt elk geval.
+Waar WriteNow een document beschadigde of vastliep, doet WriteThen bewust iets anders. [De lijst met verschillen](https://github.com/Oele/writethen/blob/main/docs/deviations.md) noemt elk geval. In Modern werken ook ongedaan maken, de toetsen en zoeken zoals in programma’s van nu. In Klassiek blijft dat zoals bij WriteNow.
 
 ## Wat het niet gebruikt
 
