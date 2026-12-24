@@ -1,0 +1,34 @@
++++
+title = "WriteThen downloaden"
+description = "WriteThen in de browser en als programma voor de Mac, Windows en Linux."
+template = "download.html"
+slug = "download"
+
+[extra]
+lede = "Alle versies hier zijn vroege versies. Na elke wijziging die de tests doorstaat, komt er een nieuwe. Bewaar kopieën van documenten die belangrijk voor je zijn. Het programma zelf is nu nog Engels."
+
+[[extra.platforms]]
+name = "In de browser"
+needs = "Je hoeft niets te installeren"
+links = [{ name = "Open WriteThen", url = "https://oele.github.io/writethen/" }]
+text = "Als je het één keer hebt gebruikt, werkt het ook zonder internet. Een webpagina kan niet over een bestand heen schrijven. Elke keer dat je bewaart, komt er daarom een nieuwe kopie bij je downloads. In Chrome en Edge kun je de pagina installeren met het teken in de adresbalk. WriteThen krijgt dan een eigen venster."
+
+[[extra.platforms]]
+name = "Mac"
+needs = "macOS 13 of nieuwer, met een Apple- of Intel-processor"
+links = [{ name = "Download voor de Mac", file = "WriteThen.zip" }]
+text = "WriteThen heeft nog geen handtekening van een Apple-ontwikkelaar, dus de Mac houdt het de eerste keer tegen. Open het één keer en kies daarna *Open toch* in Systeeminstellingen, onder Privacy en beveiliging."
+
+[[extra.platforms]]
+name = "Windows"
+needs = "Windows 10 of 11, 64-bits Intel of AMD"
+links = [{ name = "Download het installatieprogramma", file = "WriteThen-windows-x64-setup.exe" }, { name = "Zip, zonder installatie", file = "WriteThen-windows-x64.zip" }]
+text = "Je hebt geen beheerder nodig om het te installeren. WriteThen is niet ondertekend, dus Windows waarschuwt je de eerste keer. Kies dan *Meer informatie* en daarna *Toch uitvoeren*. Het is tot nu toe automatisch getest op Windows Server 2025, en nog niet op een gewone computer met Windows 10 of 11."
+
+[[extra.platforms]]
+name = "Linux"
+needs = "Ubuntu 22.04 of nieuwer, Debian 12 of nieuwer, of elk systeem met Flatpak; 64-bits Intel of AMD"
+links = [{ name = "Download de .deb", file = "WriteThen-amd64.deb" }, { name = "Flatpak", file = "WriteThen.flatpak" }]
+text = "Open de .deb met je softwarecentrum, of installeer hem met `sudo apt install ./WriteThen-amd64.deb`. Voor de andere gebruik je `flatpak install ./WriteThen.flatpak`. Die haalt de onderdelen van GNOME van Flathub als je ze nog niet hebt, en ziet alleen de bestanden die je zelf kiest, opent of erheen sleept."
++++
+Alle bestanden staan bij [de voorlopige versie](https://github.com/Oele/writethen/releases/tag/preview) op GitHub. Wil je WriteThen zelf bouwen, volg dan [de aanwijzingen bij de broncode](https://github.com/Oele/writethen#try-it) (in het Engels).

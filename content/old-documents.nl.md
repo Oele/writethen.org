@@ -1,0 +1,40 @@
++++
+title = "Je oude documenten openen"
+description = "WriteThen opent documenten van WriteNow 1 tot en met 4 en van MacWrite, en bewaart ze als WriteNow, RTF of tekst."
+slug = "oude-documenten"
+
+[extra]
+lede = "Brieven, scripties en verhalen van een Macintosh uit de jaren tachtig of negentig kun je weer lezen, veranderen en afdrukken."
++++
+## Probeer het met één document
+
+1. [Open WriteThen in de browser](https://oele.github.io/writethen/) of [download het](@/download.nl.md). Ook in de browser blijft het document op je eigen computer: er wordt niets verstuurd.
+2. Kies **File ▸ Open…** en wijs het bestand aan. Bestanden van een oude Macintosh hebben vaak geen einde zoals *.wn*, en je computer weet dan misschien niet wat het zijn. WriteThen kijkt naar wat er in het bestand staat, niet naar de naam.
+3. Kies **File ▸ Save As…** en bewaar het als WriteNow om er in WriteThen mee verder te gaan, of als RTF voor een andere tekstverwerker.
+
+De menu’s van WriteThen zijn nu nog Engels, daarom staan ze hier ook zo.
+
+Een document van WriteNow 4 gaat open zoals het is. Iets ouders, of van een andere soort, gaat open als een nieuw document. Het oude bestand blijft dan zoals het was.
+
+## Wat het opent
+
+- Documenten van **WriteNow**, van de eerste versie tot en met versie 4
+- Documenten van **MacWrite**, maar niet van MacWrite II
+- **RTF**, dat bijna elke tekstverwerker kan maken
+- **Platte tekst**
+
+Documenten van MacWrite II, Microsoft Word, Microsoft Works en WordPerfect opent het niet. Laat een ander programma daar eerst RTF van maken.
+
+## Wat er anders uit kan zien
+
+**Regels kunnen ergens anders eindigen.** Computers van nu hebben andere lettertypen, of andere versies ervan. WriteThen zet de letters zo dat de regels er dicht bij in de buurt komen, maar ongeveer één op de vier regels eindigt toch bij een ander woord. Kijk dus naar de overgangen tussen de pagina’s voordat je afdrukt.
+
+**Versierde lijnen.** Sommige patronen voor horizontale lijnen waren eigen tekenwerk van WriteNow. WriteThen biedt die niet aan. Staat er een in je document, dan zie je hem nog wel.
+
+**Beschadigde bestanden.** Kopieën die via oude diskettes of e-mail zijn gegaan, zijn soms beschadigd. WriteThen laat dan zien wat het kan lezen, of zegt dat het bestand niet open kan.
+
+## Terug naar een oude Macintosh
+
+WriteThen bewaart documenten van WriteNow 4, en die opent WriteNow 4 zelf ook. Voor oudere computers kan het bewaren als WriteNow 2.2 en als MacWrite, met alles wat daarin past. Tekens die de oude Macintosh niet had, zoals ł of een emoji, verschijnen daar als vraagteken.
+
+In de Engelse handleiding staat meer, onder [Files and formats](https://oele.github.io/writethen/guide/files.html) en [If you knew WriteNow](https://oele.github.io/writethen/guide/writenow.html).

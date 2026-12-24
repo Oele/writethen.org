@@ -6,6 +6,10 @@ compile_sass = true
 build_search_index = false
 generate_feeds = false
 
+[languages.nl]
+title = "WriteThen · Een tekstverwerker die werkt zoals WriteNow"
+description = "WriteThen is een gratis opensource-tekstverwerker voor de Mac, Windows, Linux en de browser. Het werkt zoals WriteNow voor de klassieke Macintosh en opent de documenten daarvan."
+
 [markdown]
 smart_punctuation = true
 
@@ -18,10 +22,64 @@ app = "https://oele.github.io/writethen/"
 guide = "https://oele.github.io/writethen/guide/"
 source = "https://github.com/Oele/writethen"
 downloads = "https://github.com/Oele/writethen/releases/download/preview"
+
+# The words of the templates. What a page itself says is in content/, one file per language.
+[extra.text.en]
+name = "English"
+og_image = "og.png"
+og_alt = "Write the way WriteNow did, on the computer you have now. WriteThen, writethen.org."
+skip = "Skip to content"
+menu = "Main"
 nav = [
-  { name = "Download", url = "/download/" },
-  { name = "Old documents", url = "/old-documents/" },
-  { name = "Features", url = "/features/" },
+  { name = "Download", page = "@/download.md" },
+  { name = "Old documents", page = "@/old-documents.md" },
+  { name = "Features", page = "@/features.md" },
   { name = "Guide", url = "https://oele.github.io/writethen/guide/" },
-  { name = "How it is made", url = "/made/" },
+  { name = "How it is made", page = "@/made.md" },
 ]
+about = "WriteThen is open source under the Apache License 2.0. It is an independent project and has no connection with the makers of WriteNow."
+source = "Source on GitHub"
+issues = "Report a problem"
+site_source = "This site’s source"
+privacy = "No cookies, no trackers. This site is hosted on GitHub Pages, which sees your IP address when you visit it."
+feature = "Feature"
+of = "of"
+complete = "complete"
+partly_count = "partly"
+yes = "Yes"
+part = "Partly"
+no = "No"
+none = "Does not apply"
+note = "Note"
+count = "A feature that is partly there counts for half. What does not apply on a platform is not counted. The list is that of"
+at = "at"
+
+[extra.text.nl]
+name = "Nederlands"
+og_image = "og-nl.png"
+og_alt = "Schrijven zoals met WriteNow, op de computer van nu. WriteThen, writethen.org."
+skip = "Naar de inhoud"
+menu = "Hoofdmenu"
+nav = [
+  { name = "Download", page = "@/download.md" },
+  { name = "Oude documenten", page = "@/old-documents.md" },
+  { name = "Functies", page = "@/features.md" },
+  { name = "Handleiding", url = "https://oele.github.io/writethen/guide/" },
+  { name = "Hoe het gemaakt is", page = "@/made.md" },
+]
+about = "WriteThen is opensource onder de Apache-licentie 2.0. Het is een zelfstandig project en heeft geen band met de makers van WriteNow."
+source = "Broncode op GitHub"
+issues = "Een probleem melden"
+site_source = "Broncode van deze site"
+privacy = "Geen cookies, geen trackers. Deze site staat op GitHub Pages. GitHub ziet je IP-adres als je de site bezoekt."
+feature = "Functie"
+of = "van"
+complete = "helemaal"
+partly_count = "deels"
+yes = "Ja"
+part = "Deels"
+no = "Nee"
+none = "Niet van toepassing"
+note = "Toelichting"
+count = "Een functie die er deels is, telt voor de helft. Wat op een systeem niet van toepassing is, telt niet mee. De lijst komt uit"
+at = "van versie"

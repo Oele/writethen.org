@@ -1,6 +1,32 @@
 +++
 title = "WriteThen"
 
+[extra]
+headline = "Write the way WriteNow did, on the computer you have now."
+lede = "WriteThen is an open-source word processor for the Mac, Windows, Linux and the browser. It works like WriteNow, the small, quick and calm word processor of the classic Macintosh, and it opens WriteNow’s documents."
+start = "Start writing in the browser"
+download = "Download the application"
+aside = "Nothing you write is sent anywhere. WriteThen is still young, so keep copies of documents you care about."
+looks = "One program, with two looks to choose from."
+
+[extra.old]
+title = "Your old WriteNow documents open again"
+text = [
+  "WriteThen reads documents from the first version of WriteNow to version 4. It looks at what is in a file and not at its name, so a file from an old disk needs no ending like .wn.",
+  "It saves WriteNow documents too, and WriteNow 4 itself opens those.",
+]
+link = "More about old documents"
+facts = [
+  { term = "Opens", text = "WriteNow 1 to 4, MacWrite, RTF, plain text" },
+  { term = "Saves", text = "WriteNow 4 and 2.2, MacWrite, RTF, plain text" },
+  { term = "Not", text = "MacWrite II, Word, Works and WordPerfect. Let another program save those as RTF first." },
+]
+
+[extra.pages]
+title = "For letters, reports, stories and all else that ends up on pages"
+more = "There are also styles, pictures, mail merge, find and replace, an English spelling check and a print preview."
+link = "See what works on each platform"
+
 [[extra.samples]]
 picture = "tabs"
 title = "A ruler for each paragraph."
@@ -15,4 +41,14 @@ text = "Add and remove rows and columns, and split or join cells, from a small c
 picture = "note"
 title = "Notes that stay with their page."
 text = "WriteThen numbers a footnote and puts it at the foot of the right page."
+
+[extra.made]
+title = "Made by watching, not by copying"
+steps = [
+  { title = "Observe", text = "The original WriteNow runs in an emulated Macintosh. Scripts use its mouse and keyboard and record what it does." },
+  { title = "Write it down", text = "A specification says how WriteNow behaves, and names the experiments behind it." },
+  { title = "Make it anew", text = "WriteThen’s own code is written to do the same. Where it differs on purpose, a public list says how." },
+]
+text = "Nobody took WriteNow’s program apart, and WriteThen has none of its code, pictures, fonts or manuals."
+link = "How it is made"
 +++

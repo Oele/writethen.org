@@ -3,22 +3,26 @@
 {% block description %}{{ page.description }}{% endblock description %}
 {% block main %}
 {% set f = load_data(path="data/features.json") %}
+{% set t = config.extra.text[lang] %}
+{% set words = {"yes": t.yes, "part": t.part, "no": t.no} %}
+{# The list itself is English in every language of the site. #}
+{% if lang == "en" %}{% set in_english = "" %}{% else %}{% set in_english = ' lang="en"' %}{% endif %}
 <article class="sheet">
   <h1>{{ page.title }}</h1>
   <p class="lede">{{ page.extra.lede }}</p>
   <dl class="totals">
-    {% for t in f.totals %}<div><dt>{{ t.platform }}</dt><dd><strong>{{ t.percent }}%</strong> {{ t.yes }} of {{ t.applies }} complete{% if t.part %}, {{ t.part }} partly{% endif %}</dd></div>{% endfor %}
+    {% for n in f.totals %}<div><dt>{{ n.platform }}</dt><dd><strong>{{ n.percent }}%</strong> {{ n.yes }} {{ t.of }} {{ n.applies }} {{ t.complete }}{% if n.part %}, {{ n.part }} {{ t.partly_count }}{% endif %}</dd></div>{% endfor %}
   </dl>
-  <p class="aside">A feature that is partly there counts for half. What does not apply on a platform is not counted. The list is that of <a href="{{ f.source_url }}">docs/features.md</a> at {{ f.commit }}, {{ f.commit_date }}.</p>
+  <p class="aside">{{ t.count }} <a href="{{ f.source_url }}">docs/features.md</a> {{ t.at }} {{ f.commit }}, {{ f.commit_date }}.</p>
   {% for s in f.sections %}
   <section class="features">
-    <h2 id="{{ s.title | slugify }}">{{ s.title }}</h2>
+    <h2 id="{{ s.title | slugify }}"{{ in_english | safe }}>{{ s.title }}</h2>
     <div class="scroll" tabindex="0" role="region" aria-labelledby="{{ s.title | slugify }}">
     <table>
-      <thead><tr><th scope="col">Feature</th>{% for p in f.platforms %}<th scope="col">{{ p }}</th>{% endfor %}</tr></thead>
+      <thead><tr><th scope="col">{{ t.feature }}</th>{% for p in f.platforms %}<th scope="col">{{ p }}</th>{% endfor %}</tr></thead>
       <tbody>
         {% for r in s.rows %}
-        <tr><th scope="row">{{ r.feature | markdown(inline=true) | safe }}{% if r.note %}<details><summary>Note</summary><p>{{ r.note | markdown(inline=true) | safe }}</p></details>{% endif %}</th>{% for v in r.status %}<td class="{% if v == "yes" %}yes{% elif v == "part" %}part{% elif v == "no" %}no{% else %}none{% endif %}">{% if v == "yes" %}Yes{% elif v == "part" %}Partly{% elif v == "no" %}No{% else %}<span aria-hidden="true">–</span><span class="hidden">Does not apply</span>{% endif %}</td>{% endfor %}</tr>
+        <tr><th scope="row"><span{{ in_english | safe }}>{{ r.feature | markdown(inline=true) | safe }}</span>{% if r.note %}<details><summary>{{ t.note }}</summary><p{{ in_english | safe }}>{{ r.note | markdown(inline=true) | safe }}</p></details>{% endif %}</th>{% for v in r.status %}<td class="{% if v == "yes" %}yes{% elif v == "part" %}part{% elif v == "no" %}no{% else %}none{% endif %}">{% if v in words %}{{ words[v] }}{% else %}<span aria-hidden="true">–</span><span class="hidden">{{ t.none }}</span>{% endif %}</td>{% endfor %}</tr>
         {% endfor %}
       </tbody>
     </table>

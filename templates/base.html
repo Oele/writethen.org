@@ -1,5 +1,8 @@
+{% set t = config.extra.text[lang] %}
+{% set home = get_url(path="@/_index.md", lang=lang) %}
+{% if page is defined %}{% set translations = page.translations %}{% elif section is defined %}{% set translations = section.translations %}{% else %}{% set translations = [] %}{% endif %}
 <!doctype html>
-<html lang="en">
+<html lang="{{ lang }}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -10,34 +13,40 @@
 <meta name="description" content="{% block description %}{{ config.description }}{% endblock description %}">
 <link rel="canonical" href="{{ current_url | default(value=config.base_url) | safe }}">
 {% if page is defined %}{% set og_title = page.title ~ " · " ~ config.extra.name %}{% set og_description = page.description | default(value=config.description) %}{% else %}{% set og_title = config.title %}{% set og_description = config.description %}{% endif %}
-<meta property="og:type" content="website">
+{% for o in translations %}<link rel="alternate" hreflang="{{ o.lang }}" href="{{ o.permalink | safe }}">
+{% if o.lang == config.default_language %}<link rel="alternate" hreflang="x-default" href="{{ o.permalink | safe }}">
+{% endif %}{% endfor %}<meta property="og:type" content="website">
 <meta property="og:site_name" content="{{ config.extra.name }}">
 <meta property="og:title" content="{{ og_title }}">
 <meta property="og:description" content="{{ og_description }}">
 <meta property="og:url" content="{{ current_url | default(value=config.base_url) | safe }}">
-<meta property="og:image" content="{{ config.base_url }}/images/og.png">
+<meta property="og:image" content="{{ config.base_url }}/images/{{ t.og_image }}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Write the way WriteNow did, on the computer you have now. WriteThen, writethen.org.">
+<meta property="og:image:alt" content="{{ t.og_alt }}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="{{ get_url(path='favicon.svg') }}" type="image/svg+xml">
 <link rel="preload" href="{{ get_url(path='fonts/gelasio-latin-wght-normal.woff2') }}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{ get_url(path='site.css', cachebust=true) }}">
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
+<a class="skip" href="#main">{{ t.skip }}</a>
 <div class="top">
 <header class="site-header">
-  <a class="brand" href="{{ get_url(path='/') }}"{% if current_path is defined and current_path == "/" %} aria-current="page"{% endif %}><img src="{{ get_url(path='favicon.svg') }}" width="36" height="36" alt="">{{ config.extra.name }}</a>
-  <nav aria-label="Main">
+  <a class="brand" href="{{ home }}"{% if current_url is defined and current_url == home %} aria-current="page"{% endif %}><img src="{{ get_url(path='favicon.svg') }}" width="36" height="36" alt="">{{ config.extra.name }}</a>
+  <nav aria-label="{{ t.menu }}">
     <ul>
-      {% for item in config.extra.nav %}
-      {% if item.url is starting_with(pat="http") %}
+      {% for item in t.nav %}
+      {% if item.url is defined %}
       <li><a href="{{ item.url }}">{{ item.name }}</a></li>
       {% else %}
-      <li><a href="{{ get_url(path=item.url, trailing_slash=true) }}"{% if current_path is defined and current_path == item.url %} aria-current="page"{% endif %}>{{ item.name }}</a></li>
+      {% set url = get_url(path=item.page, lang=lang) %}
+      <li><a href="{{ url }}"{% if current_url is defined and current_url == url %} aria-current="page"{% endif %}>{{ item.name }}</a></li>
       {% endif %}
       {% endfor %}
+      {% for o in translations %}{% if o.lang != lang %}
+      <li><a href="{{ o.permalink }}" lang="{{ o.lang }}" hreflang="{{ o.lang }}">{{ config.extra.text[o.lang].name }}</a></li>
+      {% endif %}{% endfor %}
     </ul>
   </nav>
 </header>
@@ -50,13 +59,13 @@
 {% block main %}{% endblock main %}
 </main>
 <footer class="site-footer">
-  <p>WriteThen is open source under the Apache License 2.0. It is an independent project and has no connection with the makers of WriteNow.</p>
+  <p>{{ t.about }}</p>
   <ul>
-    <li><a href="{{ config.extra.source }}">Source on GitHub</a></li>
-    <li><a href="{{ config.extra.source }}/issues">Report a problem</a></li>
-    <li><a href="https://github.com/Oele/writethen.org">This site’s source</a></li>
+    <li><a href="{{ config.extra.source }}">{{ t.source }}</a></li>
+    <li><a href="{{ config.extra.source }}/issues">{{ t.issues }}</a></li>
+    <li><a href="https://github.com/Oele/writethen.org">{{ t.site_source }}</a></li>
   </ul>
-  <p class="fine">No cookies, no trackers. This site is hosted on GitHub Pages, which sees your IP address when you visit it.</p>
+  <p class="fine">{{ t.privacy }}</p>
 </footer>
 </body>
 </html>

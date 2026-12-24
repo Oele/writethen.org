@@ -13,6 +13,12 @@ python3 scripts/import-writethen.py _writethen                     # the feature
 zola serve                                                         # http://127.0.0.1:1111, rebuilt on every change
 ```
 
+## Languages
+
+English is at `/`, Dutch at `/nl/`. A page is `content/NAME.md` with its Dutch twin `content/NAME.nl.md`; the words of the
+menu, the footer and the tables are in `config.toml` under `extra.text`. Change both languages together. The feature list
+itself comes from WriteThen in English.
+
 ## Rules for what the site says
 
 - Every claim about WriteThen is checked by its own agent before it goes live.

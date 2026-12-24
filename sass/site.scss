@@ -35,7 +35,7 @@ img { max-width: 100%; height: auto; }
 // The menu and the ruler stay in sight, as in the app, where the window has room for them: wide enough for the menu
 // on one line, high enough to leave the page most of it. In rem, so that they give way when someone enlarges the text.
 .top { background: var(--desk); }
-@media screen and (min-width: 50rem) and (min-height: 40rem) {
+@media screen and (min-width: 62rem) and (min-height: 40rem) {
   .top { position: sticky; top: 0; z-index: 2; }
   html { scroll-padding-top: 9rem; }
 }
