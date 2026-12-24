@@ -7,7 +7,7 @@ lede = "WriteThen is an open-source word processor for the Mac, Windows, Linux a
 start = "Start writing in the browser"
 download = "Download the application"
 aside = "Nothing you write is sent anywhere. WriteThen is still young, so keep copies of documents you care about."
-looks = "One program, with two looks to choose from."
+looks = "One program, with two looks to choose from. You switch at the top right of the window, next to the zoom."
 
 [extra.old]
 title = "Your old WriteNow documents open again"
@@ -24,7 +24,7 @@ facts = [
 
 [extra.pages]
 title = "For letters, reports, stories and all else that ends up on pages"
-more = "There are also styles, pictures, mail merge, find and replace, an English spelling check and a print preview."
+more = "There are also styles, pictures, mail merge, find and replace, zoom, an English spelling check and a print preview."
 link = "See what works on each platform"
 
 [[extra.samples]]

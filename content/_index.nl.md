@@ -7,7 +7,7 @@ lede = "WriteThen is een gratis opensource-tekstverwerker voor de Mac, Windows, 
 start = "Begin met schrijven in de browser"
 download = "Download het programma"
 aside = "Wat je schrijft, wordt nergens heen gestuurd. WriteThen is nog jong, dus bewaar kopieën van documenten die belangrijk voor je zijn. Het programma en de handleiding zijn nu nog Engels. Aan een Nederlandse versie wordt gewerkt."
-looks = "Eén programma, met twee uiterlijken om uit te kiezen."
+looks = "Eén programma, met twee uiterlijken om uit te kiezen. Je wisselt rechtsboven in het venster, naast de zoom."
 
 # The guide describes the pictures in English only; these say the same in Dutch.
 [extra.alts]
@@ -32,7 +32,7 @@ facts = [
 
 [extra.pages]
 title = "Voor brieven, verslagen, verhalen en alles wat op papier komt"
-more = "Er zijn ook stijlen, plaatjes, standaardbrieven met een adressenlijst, zoeken en vervangen, een Engelse spellingcontrole en een afdrukvoorbeeld."
+more = "Er zijn ook stijlen, plaatjes, standaardbrieven met een adressenlijst, zoeken en vervangen, zoom, een Engelse spellingcontrole en een afdrukvoorbeeld."
 link = "Bekijk wat op elk systeem werkt"
 
 [[extra.samples]]
