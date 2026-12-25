@@ -26,7 +26,7 @@ facts = [
 
 [extra.pages]
 title = "For letters, reports, stories and all else that ends up on pages"
-more = "There are also styles, pictures, mail merge, find and replace, zoom, an English spelling check and a print preview. The menus are in English or Dutch."
+more = "There are also styles, pictures, mail merge, find and replace, zoom, a print preview, and a spelling check for English and Dutch (on Windows only English for now). The menus are in English or Dutch."
 link = "See what works on each platform"
 
 [[extra.samples]]
