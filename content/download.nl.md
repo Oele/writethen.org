@@ -5,7 +5,7 @@ template = "download.html"
 slug = "download"
 
 [extra]
-lede = "Alle versies hier zijn vroege versies. Na elke wijziging die de tests doorstaat, komt er een nieuwe. Bewaar kopieën van documenten die belangrijk voor je zijn. WriteThen volgt de taal van je computer, Nederlands of Engels. Je kunt ook zelf kiezen: in het menu Bestand bij Voorkeuren voor WriteThen…, of op de Mac in het menu WriteThen bij Instellingen…"
+lede = "Alle versies hier zijn vroege versies. Na elke wijziging die de tests doorstaat, komt er een nieuwe. Bewaar kopieën van documenten die belangrijk voor je zijn. De programma’s werken zichzelf niet bij. Wil je een nieuwere versie, download die dan hier opnieuw."
 
 [[extra.platforms]]
 name = "In de browser"
@@ -31,4 +31,6 @@ needs = "Ubuntu 22.04 of nieuwer, Debian 12 of nieuwer, of elk systeem met Flatp
 links = [{ name = "Download de .deb", file = "WriteThen-amd64.deb" }, { name = "Flatpak", file = "WriteThen.flatpak" }]
 text = "Open de .deb met je softwarecentrum, of installeer hem met `sudo apt install ./WriteThen-amd64.deb`. Voor de andere gebruik je `flatpak install ./WriteThen.flatpak`. Die haalt de onderdelen van GNOME van Flathub als je ze nog niet hebt, en ziet alleen de bestanden die je zelf kiest, opent of erheen sleept."
 +++
+WriteThen volgt de taal van je computer, Nederlands of Engels. Je kunt ook zelf kiezen: in het menu Bestand bij *Voorkeuren voor WriteThen…*, of op de Mac in het menu WriteThen bij *Instellingen…*
+
 Alle bestanden staan bij [de voorlopige versie](https://github.com/Oele/writethen/releases/tag/preview) op GitHub. Wil je WriteThen zelf bouwen, volg dan [de aanwijzingen bij de broncode](https://github.com/Oele/writethen#try-it) (in het Engels).

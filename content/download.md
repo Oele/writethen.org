@@ -4,7 +4,7 @@ description = "WriteThen in the browser and as an application for the Mac, Windo
 template = "download.html"
 
 [extra]
-lede = "Every version here is an early one, made anew after each change that passes the tests. Keep copies of documents you care about. WriteThen follows the language of your computer, English or Dutch. You can also choose one yourself, in the File menu under WriteThen Preferences…"
+lede = "Every version here is an early one, made anew after each change that passes the tests. Keep copies of documents you care about. The applications do not update themselves: for a newer version, download it here again."
 
 [[extra.platforms]]
 name = "In the browser"
@@ -30,4 +30,6 @@ needs = "Ubuntu 22.04 or later, Debian 12 or later, or any system with Flatpak; 
 links = [{ name = "Download the .deb", file = "WriteThen-amd64.deb" }, { name = "Flatpak", file = "WriteThen.flatpak" }]
 text = "Open the .deb with your software centre, or install it with `sudo apt install ./WriteThen-amd64.deb`. For the other, use `flatpak install ./WriteThen.flatpak`; that one gets GNOME’s libraries from Flathub if they are not there yet, and sees only the files that you choose, open or drop."
 +++
+WriteThen follows the language of your computer, English or Dutch. You can also choose one yourself, in the File menu under *WriteThen Preferences…*
+
 All files are on [the preview release](https://github.com/Oele/writethen/releases/tag/preview) on GitHub. To build WriteThen yourself, follow [the instructions in the source](https://github.com/Oele/writethen#try-it).
