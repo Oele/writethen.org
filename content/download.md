@@ -16,7 +16,7 @@ text = "It also works without a network once you have used it. A page cannot wri
 name = "Mac"
 needs = "macOS 13 or later, on Apple or Intel processors"
 links = [{ name = "Download for Mac", file = "WriteThen.zip" }]
-text = "WriteThen is signed, and Apple has checked it for harmful software. The first time, macOS only asks whether you want to open a program from the internet: choose *Open*."
+text = "If you find WriteThen.zip among your downloads, double-click it. Then drag WriteThen to your *Applications* folder and open it there. WriteThen is signed, and Apple has checked it for harmful software. The first time, macOS only asks whether you want to open a program from the internet: choose *Open*."
 
 [[extra.platforms]]
 name = "Windows"

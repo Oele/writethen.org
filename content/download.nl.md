@@ -17,7 +17,7 @@ text = "Als je het één keer hebt gebruikt, werkt het ook zonder internet. Een 
 name = "Mac"
 needs = "macOS 13 of nieuwer, met een Apple- of Intel-processor"
 links = [{ name = "Download voor de Mac", file = "WriteThen.zip" }]
-text = "WriteThen is ondertekend, en Apple heeft het gecontroleerd op schadelijke software. De eerste keer vraagt macOS alleen of je een programma van internet wilt openen. Kies dan *Open*."
+text = "Staat WriteThen.zip bij je downloads, dubbelklik er dan op. Sleep WriteThen daarna naar de map *Apps* en open het daar. WriteThen is ondertekend, en Apple heeft het gecontroleerd op schadelijke software. De eerste keer vraagt macOS alleen of je een programma van internet wilt openen. Kies dan *Open*."
 
 [[extra.platforms]]
 name = "Windows"
