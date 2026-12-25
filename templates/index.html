@@ -1,6 +1,7 @@
 {% extends "base.html" %}
 {% block main %}
-{% set pictures = load_data(path="data/pictures.json") %}
+{% set all_pictures = load_data(path="data/pictures.json") %}
+{% set pictures = all_pictures[lang] %}
 {% set e = section.extra %}
 <section class="sheet hero">
   <h1>{{ e.headline }}<span class="caret" aria-hidden="true"></span></h1>
@@ -14,7 +15,7 @@
       <input type="radio" name="look" id="look-classic"><label for="look-classic">{{ e.classic }}</label>
     </fieldset>
     {% for look in ["window", "classic"] %}
-    <img class="{{ look }}" src="{{ get_url(path='app/' ~ look ~ '.png') }}" width="{{ pictures[look].width }}" height="{{ pictures[look].height }}" alt="{% if e.alts is defined %}{{ e.alts[look] }}{% else %}{{ pictures[look].alt }}{% endif %}">
+    <img class="{{ look }}" src="{{ get_url(path='app/' ~ lang ~ '/' ~ look ~ '.png') }}" width="{{ pictures[look].width }}" height="{{ pictures[look].height }}" alt="{{ pictures[look].alt }}">
     {% endfor %}
   </form>
 </section>
@@ -37,7 +38,7 @@
   <h2>{{ e.pages.title }}</h2>
   <div class="samples">
     {% for sample in e.samples %}
-    <figure><img src="{{ get_url(path='app/' ~ sample.picture ~ '.png') }}" width="{{ pictures[sample.picture].width }}" height="{{ pictures[sample.picture].height }}" alt="{% if e.alts is defined %}{{ e.alts[sample.picture] }}{% else %}{{ pictures[sample.picture].alt }}{% endif %}" loading="lazy"><figcaption><strong>{{ sample.title }}</strong> {{ sample.text }}</figcaption></figure>
+    <figure><img src="{{ get_url(path='app/' ~ lang ~ '/' ~ sample.picture ~ '.png') }}" width="{{ pictures[sample.picture].width }}" height="{{ pictures[sample.picture].height }}" alt="{{ pictures[sample.picture].alt }}" loading="lazy"><figcaption><strong>{{ sample.title }}</strong> {{ sample.text }}</figcaption></figure>
     {% endfor %}
   </div>
   <p>{{ e.pages.more }} <a href="{{ get_url(path='@/features.md', lang=lang) }}">{{ e.pages.link }}</a></p>

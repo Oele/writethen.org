@@ -6,18 +6,10 @@ headline = "Schrijven zoals met WriteNow, op de computer van nu."
 lede = "WriteThen is een gratis opensource-tekstverwerker voor de Mac, Windows, Linux en de browser. Het werkt zoals WriteNow, de kleine, snelle en rustige tekstverwerker van de klassieke Macintosh, en het opent de documenten die je daarmee hebt gemaakt."
 start = "Begin met schrijven in de browser"
 download = "Download het programma"
-aside = "Wat je schrijft, wordt nergens heen gestuurd. WriteThen is nog jong, dus bewaar kopieën van documenten die belangrijk voor je zijn. Het programma spreekt Nederlands. De handleiding en de afbeeldingen hieronder zijn nu nog Engels."
+aside = "Wat je schrijft, wordt nergens heen gestuurd. WriteThen is nog jong, dus bewaar kopieën van documenten die belangrijk voor je zijn."
 looks = "WriteThen kan eruitzien en werken als een programma van nu, of als een programma uit 1990. Je wisselt rechtsboven in het venster."
 modern = "Modern"
 classic = "Klassiek"
-
-# The guide describes the pictures in English only; these say the same in Dutch.
-[extra.alts]
-window = "Een brief in het venster van WriteThen: bovenaan de menu’s, daaronder de liniaal en dan de pagina met de tekst."
-classic = "Het venster van WriteThen in zwart-wit, met de letters en lijnen van een programma uit 1990."
-tabs = "Een menukaart: links de namen van de gerechten, dan rijen puntjes, en rechts de prijzen netjes onder elkaar."
-table = "Een tabel met vier kolommen en vier rijen, met daarnaast de kolom met negen knoppen."
-note = "De onderkant van een pagina: regels tekst met een verhoogde 1, een korte streep en de noot met hetzelfde nummer."
 
 [extra.old]
 title = "Je oude documenten van WriteNow gaan weer open"
@@ -34,7 +26,7 @@ facts = [
 
 [extra.pages]
 title = "Voor brieven, verslagen, verhalen en alles wat op papier komt"
-more = "Er zijn ook stijlen, plaatjes, standaardbrieven met een adressenlijst, zoeken en vervangen, zoom, een afdrukvoorbeeld en een spellingcontrole voor Nederlands en Engels (op Windows nu nog alleen Engels)."
+more = "Er zijn ook stijlen, plaatjes, standaardbrieven met een adressenlijst, zoeken en vervangen, zoom, een afdrukvoorbeeld en een spellingcontrole voor Nederlands en Engels. Het programma en de handleiding zijn er in het Nederlands en het Engels."
 link = "Bekijk wat op elk systeem werkt"
 
 [[extra.samples]]

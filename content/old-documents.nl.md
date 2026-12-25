@@ -10,7 +10,7 @@ lede = "Brieven, scripties en verhalen van een Macintosh uit de jaren tachtig of
 
 1. [Open WriteThen in de browser](https://oele.github.io/writethen/) of [download het](@/download.nl.md). Ook in de browser blijft het document op je eigen computer: er wordt niets verstuurd.
 2. Kies **Bestand ▸ Openen…** (op de Mac **Archief ▸ Open…**) en wijs het bestand aan. Bestanden van een oude Macintosh hebben vaak geen extensie zoals *.wn*, en je computer weet dan misschien niet wat het zijn. WriteThen kijkt naar wat er in het bestand staat, niet naar de naam.
-3. Kies **Bestand ▸ Opslaan als…** (op de Mac **Archief ▸ Bewaar als…**) en bewaar het als WriteNow om er in WriteThen mee verder te gaan, of als RTF voor een andere tekstverwerker.
+3. Kies **Bestand ▸ Opslaan als…** (op de Mac **Archief ▸ Bewaar als…**) en bewaar het als WriteThen om ermee verder te gaan, of als RTF voor een andere tekstverwerker.
 
 Een document van WriteNow 4 gaat open zoals het is. Iets ouders, of van een andere soort, gaat open als een nieuw document. Het oude bestand blijft dan zoals het was.
 
@@ -33,6 +33,6 @@ Documenten van MacWrite II, Microsoft Word, Microsoft Works en WordPerfect opent
 
 ## Terug naar een oude Macintosh
 
-WriteThen bewaart documenten van WriteNow 4, en die opent WriteNow 4 zelf ook. Voor oudere computers kan het bewaren als WriteNow 2.2 en als MacWrite, met alles wat daarin past. Tekens die de oude Macintosh niet had, zoals ł of een emoji, verschijnen daar als vraagteken.
+WriteThen gebruikt voor zijn eigen documenten de bestanden van WriteNow 4. WriteNow 4 zelf opent die dus ook. Voor oudere computers kan het bewaren als WriteNow 2.2 en als MacWrite, met alles wat daarin past. Tekens die de oude Macintosh niet had, zoals ł of een emoji, verschijnen daar als vraagteken.
 
-In de Engelse handleiding staat meer, onder [Files and formats](https://oele.github.io/writethen/guide/files.html) en [If you knew WriteNow](https://oele.github.io/writethen/guide/writenow.html).
+In de handleiding staat meer, onder [Bewaren, openen en versturen](https://oele.github.io/writethen/guide/nl/files.html) en [Als je WriteNow hebt gekend](https://oele.github.io/writethen/guide/nl/writenow.html).

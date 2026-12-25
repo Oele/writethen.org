@@ -5,8 +5,8 @@
 
 - docs/features.md, the one table of what each platform can do, becomes data/features.json.
   The totals are counted here as docs/count-features does, never written down by hand.
-- The pictures named in PICTURES come from docs/guide/pictures into static/app, with their size
-  and the description the guide gives them in data/pictures.json.
+- The pictures named in PICTURES come from the guide in each language of the site (GUIDES) into static/app/LANGUAGE,
+  with their size and the description that guide gives them in data/pictures.json.
 - mac/icon.svg becomes static/favicon.svg.
 """
 
@@ -21,6 +21,7 @@ from pathlib import Path
 
 STATUSES = ("yes", "part", "no", "-")
 PICTURES = ("window", "classic", "tabs", "table", "note")
+GUIDES = {"en": "docs/guide", "nl": "docs/guide/nl"}
 REPO = "https://github.com/Oele/writethen"
 
 
@@ -83,24 +84,27 @@ def main():
     (site / "data").mkdir(exist_ok=True)
     (site / "data/features.json").write_text(json.dumps(data, indent=1, ensure_ascii=False), encoding="utf-8")
 
-    guide = "\n".join(p.read_text(encoding="utf-8") for p in sorted((src / "docs/guide").glob("*.html")))
-    app, pictures = site / "static/app", {}
-    app.mkdir(parents=True, exist_ok=True)
-    for name in PICTURES:
-        file = src / f"docs/guide/pictures/{name}.png"
-        head = file.read_bytes()[:24]
-        if head[:8] != b"\x89PNG\r\n\x1a\n":
-            sys.exit(f"{file}: not a PNG file")
-        alt = re.search(rf'<img src="pictures/{name}\.png"[^>]*\balt="([^"]+)"', guide)
-        if not alt:
-            sys.exit(f"docs/guide: no description of {name}.png")
-        width, height = struct.unpack(">II", head[16:24])
-        pictures[name] = {"width": width // 2, "height": height // 2, "alt": html.unescape(alt.group(1))}
-        shutil.copyfile(file, app / file.name)
+    pictures = {}
+    for language, folder in GUIDES.items():
+        guide = "\n".join(p.read_text(encoding="utf-8") for p in sorted((src / folder).glob("*.html")))
+        app = site / "static/app" / language
+        app.mkdir(parents=True, exist_ok=True)
+        pictures[language] = {}
+        for name in PICTURES:
+            file = src / folder / f"pictures/{name}.png"
+            head = file.read_bytes()[:24]
+            if head[:8] != b"\x89PNG\r\n\x1a\n":
+                sys.exit(f"{file}: not a PNG file")
+            alt = re.search(rf'<img src="pictures/{name}\.png"[^>]*\balt="([^"]+)"', guide)
+            if not alt:
+                sys.exit(f"{folder}: no description of {name}.png")
+            width, height = struct.unpack(">II", head[16:24])
+            pictures[language][name] = {"width": width // 2, "height": height // 2, "alt": html.unescape(alt.group(1))}
+            shutil.copyfile(file, app / file.name)
     (site / "data/pictures.json").write_text(json.dumps(pictures, indent=1, ensure_ascii=False), encoding="utf-8")
     shutil.copyfile(src / "mac/icon.svg", site / "static/favicon.svg")
     print(f"WriteThen {commit[:7]}: {sum(len(s['rows']) for s in sections)} features; "
-          + ", ".join(f"{t['platform']} {t['percent']}%" for t in totals) + f"; {len(pictures)} pictures")
+          + ", ".join(f"{t['platform']} {t['percent']}%" for t in totals) + f"; {len(PICTURES)} pictures in {', '.join(pictures)}")
 
 
 if __name__ == "__main__":

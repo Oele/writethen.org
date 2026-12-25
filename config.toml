@@ -64,7 +64,7 @@ nav = [
   { name = "Download", page = "@/download.md" },
   { name = "Oude documenten", page = "@/old-documents.md" },
   { name = "Functies", page = "@/features.md" },
-  { name = "Handleiding", url = "https://oele.github.io/writethen/guide/" },
+  { name = "Handleiding", url = "https://oele.github.io/writethen/guide/nl/" },
   { name = "Hoe het gemaakt is", page = "@/made.md" },
 ]
 about = "WriteThen is opensource onder de Apache-licentie 2.0. Het is een zelfstandig project en heeft geen band met de makers van WriteNow."

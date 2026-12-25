@@ -9,7 +9,7 @@ lede = "Letters, theses and stories from a Macintosh of the 1980s or 1990s can b
 
 1. [Open WriteThen in the browser](https://oele.github.io/writethen/), or [download it](@/download.md). In the browser too, the document stays on your computer: nothing is sent anywhere.
 2. Choose **File ▸ Open…** and pick the file. Files from an old Macintosh often have no ending like *.wn*, and your computer may not know what they are. WriteThen looks at what is in the file, not at its name.
-3. Choose **File ▸ Save As…** and save it as WriteNow to go on with it in WriteThen, or as RTF for another word processor.
+3. Choose **File ▸ Save As…** and save it as WriteThen to go on with it, or as RTF for another word processor.
 
 A WriteNow 4 document opens as it is. Anything older, or of another kind, opens as a new document, and the old file stays what it was.
 
@@ -32,6 +32,6 @@ It does not open the documents of MacWrite II, Microsoft Word, Microsoft Works o
 
 ## Back to an old Macintosh
 
-WriteThen saves WriteNow 4 documents, which WriteNow 4 itself opens. For older machines it saves as WriteNow 2.2 and as MacWrite, with what those can hold. Characters that the old Macintosh did not have, such as ł or an emoji, show there as question marks.
+WriteThen’s own documents are those of WriteNow 4, which itself opens them too. For older machines it saves as WriteNow 2.2 and as MacWrite, with what those can hold. Characters that the old Macintosh did not have, such as ł or an emoji, show there as question marks.
 
-More is in the guide, under [Files and formats](https://oele.github.io/writethen/guide/files.html) and [If you knew WriteNow](https://oele.github.io/writethen/guide/writenow.html).
+More is in the guide, under [Saving, opening and sending](https://oele.github.io/writethen/guide/files.html) and [If you knew WriteNow](https://oele.github.io/writethen/guide/writenow.html).
