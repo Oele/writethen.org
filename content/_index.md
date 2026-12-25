@@ -19,9 +19,9 @@ text = [
 ]
 link = "More about old documents"
 facts = [
-  { term = "Opens", text = "WriteNow 1 to 4, MacWrite, RTF, plain text" },
-  { term = "Saves", text = "WriteNow 4 and 2.2, MacWrite, RTF, plain text" },
-  { term = "Not", text = "MacWrite II, Word, Works and WordPerfect. Let another program save those as RTF first." },
+  { term = "Opens", text = "WriteNow 1 to 4, MacWrite, Word (.docx), RTF, plain text" },
+  { term = "Saves", text = "WriteNow 4 and 2.2, MacWrite, Word (.docx), RTF, plain text" },
+  { term = "Not", text = "MacWrite II, Works, WordPerfect, and Word from before 2007 (.doc). Let another program save those as .docx first." },
 ]
 
 [extra.pages]

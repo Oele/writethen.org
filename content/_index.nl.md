@@ -19,9 +19,9 @@ text = [
 ]
 link = "Meer over oude documenten"
 facts = [
-  { term = "Opent", text = "WriteNow 1 tot en met 4, MacWrite, RTF, platte tekst" },
-  { term = "Bewaart", text = "WriteNow 4 en 2.2, MacWrite, RTF, platte tekst" },
-  { term = "Niet", text = "MacWrite II, Word, Works en WordPerfect. Laat een ander programma die eerst als RTF bewaren." },
+  { term = "Opent", text = "WriteNow 1 tot en met 4, MacWrite, Word (.docx), RTF, platte tekst" },
+  { term = "Bewaart", text = "WriteNow 4 en 2.2, MacWrite, Word (.docx), RTF, platte tekst" },
+  { term = "Niet", text = "MacWrite II, Works, WordPerfect en Word van vóór 2007 (.doc). Laat een ander programma die eerst als .docx bewaren." },
 ]
 
 [extra.pages]
