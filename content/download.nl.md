@@ -23,7 +23,14 @@ text = "Staat WriteThen.zip bij je downloads, dubbelklik er dan op. Sleep WriteT
 name = "Windows"
 needs = "Windows 10 of 11, 64-bits Intel of AMD"
 links = [{ name = "Download het installatieprogramma", file = "WriteThen-windows-x64-setup.exe" }, { name = "Zip, zonder installatie", file = "WriteThen-windows-x64.zip" }]
-text = "Je hebt geen beheerder nodig om het te installeren. Voor Windows is WriteThen nog niet ondertekend, dus je krijgt de eerste keer een waarschuwing. Kies dan *Meer informatie* en daarna *Toch uitvoeren*. Het is tot nu toe automatisch getest op Windows Server 2025, en nog niet op een gewone computer met Windows 10 of 11."
+text = "Je hebt geen beheerder nodig om het te installeren. Voor Windows is WriteThen nog niet ondertekend, dus je krijgt de eerste keer een waarschuwing. Kies dan *Meer informatie* en daarna *Toch uitvoeren*. Het is automatisch getest op Windows Server 2025 en geprobeerd op Windows 11, op een computer met een ARM-processor. Op een gewone pc met Windows 10 of 11 is het nog niet geprobeerd."
+steps_for = "Download je met Edge? Dan houdt Edge het installatieprogramma eerst tegen, omdat het niet vaak wordt gedownload. Zo krijg je het toch:"
+steps = [
+  "Ga in het lijstje *Downloads* met de muis naar het bestand en klik op de drie puntjes.",
+  "Kies *Behouden*.",
+  "Edge vraagt of je het bestand vertrouwt. Klik op het pijltje naast *Verwijderen*, dus niet op *Verwijderen* zelf, en kies *Toch behouden*.",
+  "Klik op *Bestand openen*. Daarna kan de waarschuwing van Windows zelf nog komen.",
+]
 
 [[extra.platforms]]
 name = "Linux"
