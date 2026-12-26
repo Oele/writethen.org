@@ -5,7 +5,7 @@ template = "download.html"
 slug = "download"
 
 [extra]
-lede = "Alle versies hier zijn vroege versies. Na elke wijziging die de tests doorstaat, komt er een nieuwe. Bewaar kopieën van documenten die belangrijk voor je zijn. De programma’s werken zichzelf niet bij. Wil je een nieuwere versie, download die dan hier opnieuw."
+lede = "WriteThen is nog in een vroeg stadium. Bewaar daarom kopieën van documenten die belangrijk voor je zijn. Op de Mac en op Linux kun je WriteThen vanaf de computer zelf bijwerken. Voor Windows download je een nieuwere versie hier."
 
 [[extra.platforms]]
 name = "In de browser"
@@ -18,12 +18,14 @@ name = "Mac"
 needs = "macOS 13 of nieuwer, met een Apple- of Intel-processor"
 links = [{ name = "Download voor de Mac", file = "WriteThen.zip" }]
 text = "Staat WriteThen.zip bij je downloads, dubbelklik er dan op. Sleep WriteThen daarna naar de map *Apps* en open het daar. WriteThen is ondertekend, en Apple heeft het gecontroleerd op schadelijke software. De eerste keer vraagt macOS alleen of je een programma van internet wilt openen. Kies dan *Open*."
+updates = "WriteThen kijkt één keer per dag op GitHub of er een nieuwe versie is. Het vertelt je wat er nieuw is, en installeert die alleen als je daarvoor kiest. GitHub ziet dan je IP-adres, net als elke website, maar krijgt van WriteThen niets te weten over jou of je documenten. Wil je dit niet, kies dan *WriteThen ▸ Instellingen…* en haal het vinkje weg bij *Zoek één keer per dag naar een nieuwe versie*."
 
 [[extra.platforms]]
 name = "Windows"
 needs = "Windows 10 of 11, 64-bits Intel of AMD"
 links = [{ name = "Download het installatieprogramma", file = "WriteThen-windows-x64-setup.exe" }, { name = "Zip, zonder installatie", file = "WriteThen-windows-x64.zip" }]
 text = "Je hebt geen beheerder nodig om het te installeren. Voor Windows is WriteThen nog niet ondertekend. Daarom kan er een blauw venster komen: *Uw pc wordt beschermd*. Kies daar *Meer informatie* en dan *Toch uitvoeren*. Het is automatisch getest op Windows Server 2025 en geprobeerd op Windows 11, op een computer met een ARM-processor. Op een gewone pc met Windows 10 of 11 is het nog niet geprobeerd."
+updates = "Wil je een nieuwere versie, download het installatieprogramma dan hier opnieuw. WriteThen mag openstaan terwijl je het installeert."
 steps_for = "Download je met Edge? Dan houdt Edge het installatieprogramma eerst tegen, omdat het niet vaak wordt gedownload. Zo krijg je het toch:"
 steps = [
   "Ga in het lijstje *Downloads* met de muis naar het bestand en klik op de drie puntjes.",
@@ -35,9 +37,12 @@ steps = [
 [[extra.platforms]]
 name = "Linux"
 needs = "Ubuntu 22.04 of nieuwer, Debian 12 of nieuwer, of elk systeem met Flatpak; 64-bits Intel of AMD"
-links = [{ name = "Download de .deb", file = "WriteThen-amd64.deb" }, { name = "Flatpak", file = "WriteThen.flatpak" }]
-text = "Open de .deb met je softwarecentrum, of installeer hem met `sudo apt install ./WriteThen-amd64.deb`. Voor de andere gebruik je `flatpak install ./WriteThen.flatpak`. Die haalt de onderdelen van GNOME van Flathub als je ze nog niet hebt, en ziet alleen de bestanden die je zelf kiest, opent of erheen sleept."
+links = [{ name = "Download de .deb", file = "WriteThen-amd64.deb" }, { name = "Flatpak", url = "https://oele.github.io/writethen/linux/WriteThen.flatpakref" }]
+text = "Open de .deb met je softwarecentrum, of installeer hem met `sudo apt install ./WriteThen-amd64.deb`. Voor Flatpak gebruik je `flatpak install https://oele.github.io/writethen/linux/WriteThen.flatpakref`. Die versie haalt de onderdelen van GNOME van Flathub als je ze nog niet hebt, en ziet alleen de bestanden die je zelf kiest, opent of erheen sleept."
+updates = "Nieuwe versies komen daarna mee met de gewone updates van je computer, of met die van Flatpak."
 +++
 WriteThen volgt de taal van je computer, Nederlands of Engels. Je kunt ook zelf kiezen: in het menu Bestand bij *Voorkeuren voor WriteThen…*, of op de Mac in het menu WriteThen bij *Instellingen…*
 
-Alle bestanden staan bij [de voorlopige versie](https://github.com/Oele/writethen/releases/tag/preview) op GitHub. Wil je WriteThen zelf bouwen, volg dan [de aanwijzingen bij de broncode](https://github.com/Oele/writethen#try-it) (in het Engels).
+Had je WriteThen al op een Mac of op Linux vóór de eerste officiële uitgave, build 676? Download het hier dan nog één keer. Nieuwere versies krijg je daarna zoals hierboven staat. Had je de Flatpak, verwijder die dan eerst met `flatpak uninstall org.writethen.WriteThen`. Je instellingen blijven staan.
+
+De bestanden staan ook bij [de nieuwste uitgave](https://github.com/Oele/writethen/releases/latest) op GitHub. Wil je WriteThen zelf bouwen, volg dan [de aanwijzingen bij de broncode](https://github.com/Oele/writethen#try-it) (in het Engels).

@@ -21,7 +21,7 @@ name = "WriteThen"
 app = "https://oele.github.io/writethen/"
 guide = "https://oele.github.io/writethen/guide/"
 source = "https://github.com/Oele/writethen"
-downloads = "https://github.com/Oele/writethen/releases/download/preview"
+downloads = "https://github.com/Oele/writethen/releases/latest/download"
 
 # The words of the templates. What a page itself says is in content/, one file per language.
 [extra.text.en]

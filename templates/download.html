@@ -13,6 +13,7 @@
       <p>{{ p.text | markdown(inline=true) | safe }}</p>
       {% if p.steps is defined %}<p>{{ p.steps_for | markdown(inline=true) | safe }}</p>
       <ol>{% for s in p.steps %}<li>{{ s | markdown(inline=true) | safe }}</li>{% endfor %}</ol>{% endif %}
+      {% if p.updates is defined %}<p>{{ p.updates | markdown(inline=true) | safe }}</p>{% endif %}
     </div>
   </section>
   {% endfor %}
