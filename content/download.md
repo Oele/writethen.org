@@ -22,7 +22,14 @@ text = "If you find WriteThen.zip among your downloads, double-click it. Then dr
 name = "Windows"
 needs = "Windows 10 or 11, 64-bit Intel or AMD"
 links = [{ name = "Download the installer", file = "WriteThen-windows-x64-setup.exe" }, { name = "Zip, no installation", file = "WriteThen-windows-x64.zip" }]
-text = "The installer needs no administrator. WriteThen is not signed for Windows, which therefore warns you the first time: choose *More info*, then *Run anyway*. Edge may hold the installer back before that, because few people have downloaded it: point at the file in its list of downloads, and use the three dots to keep it. WriteThen is tested automatically on Windows Server 2025, and has been tried on Windows 11, on a computer with an ARM processor. It has not yet been tried on an ordinary PC with Windows 10 or 11."
+text = "The installer needs no administrator. WriteThen is not signed for Windows, so a blue window may come up: *Windows protected your PC*. Choose *More info* there, then *Run anyway*. WriteThen is tested automatically on Windows Server 2025, and has been tried on Windows 11, on a computer with an ARM processor. It has not yet been tried on an ordinary PC with Windows 10 or 11."
+steps_for = "Do you download it with Edge? Edge holds the installer back at first, because it isn’t commonly downloaded. To get it all the same:"
+steps = [
+  "In the list *Downloads*, point at the file with the mouse and click on the three dots.",
+  "Choose *Keep*.",
+  "Edge asks whether you trust the file. Click on the arrow beside *Delete*, so not on *Delete* itself, and choose *Keep anyway*.",
+  "Click on *Open file*. Windows may still warn you after that, in the blue window.",
+]
 
 [[extra.platforms]]
 name = "Linux"
