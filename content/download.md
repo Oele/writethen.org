@@ -38,7 +38,7 @@ name = "Linux"
 needs = "Ubuntu 22.04 or later, Debian 12 or later, or any system with Flatpak; 64-bit Intel or AMD"
 links = [{ name = "Download the .deb", file = "WriteThen-amd64.deb" }, { name = "Flatpak", url = "https://oele.github.io/writethen/linux/WriteThen.flatpakref" }]
 text = "Open the .deb with your software centre, or install it with `sudo apt install ./WriteThen-amd64.deb`. For Flatpak, use `flatpak install https://oele.github.io/writethen/linux/WriteThen.flatpakref`; that one gets GNOME’s libraries from Flathub if they are not there yet, and sees only the files that you choose, open or drop."
-updates = "New versions then come with your computer’s ordinary updates, or with those of Flatpak."
+updates = "The .deb tells your system where new versions are. They then come with your computer’s ordinary updates, or with those of Flatpak. [How to switch that off](https://github.com/Oele/writethen#new-versions)."
 +++
 WriteThen follows the language of your computer, English or Dutch. You can also choose one yourself, in the File menu under *WriteThen Preferences…*, or on the Mac in the WriteThen menu under *Settings…*
 

@@ -39,7 +39,7 @@ name = "Linux"
 needs = "Ubuntu 22.04 of nieuwer, Debian 12 of nieuwer, of elk systeem met Flatpak; 64-bits Intel of AMD"
 links = [{ name = "Download de .deb", file = "WriteThen-amd64.deb" }, { name = "Flatpak", url = "https://oele.github.io/writethen/linux/WriteThen.flatpakref" }]
 text = "Open de .deb met je softwarecentrum, of installeer hem met `sudo apt install ./WriteThen-amd64.deb`. Voor Flatpak gebruik je `flatpak install https://oele.github.io/writethen/linux/WriteThen.flatpakref`. Die versie haalt de onderdelen van GNOME van Flathub als je ze nog niet hebt, en ziet alleen de bestanden die je zelf kiest, opent of erheen sleept."
-updates = "Nieuwe versies komen daarna mee met de gewone updates van je computer, of met die van Flatpak."
+updates = "De .deb vertelt je systeem waar nieuwe versies staan. Die komen daarna mee met de gewone updates van je computer, of met die van Flatpak. [Zo zet je dat uit](https://github.com/Oele/writethen#new-versions) (in het Engels)."
 +++
 WriteThen volgt de taal van je computer, Nederlands of Engels. Je kunt ook zelf kiezen: in het menu Bestand bij *Voorkeuren voor WriteThen…*, of op de Mac in het menu WriteThen bij *Instellingen…*
 
