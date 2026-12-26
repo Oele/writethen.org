@@ -10,7 +10,7 @@ lede = "WriteThen is still at an early stage, so keep copies of documents you ca
 name = "In the browser"
 needs = "Nothing to install"
 links = [{ name = "Open WriteThen", url = "https://oele.github.io/writethen/" }]
-text = "It also works without a network once you have used it. A page cannot write over a file, so each Save gives you a new copy among your downloads. In Chrome and Edge you can install the page with the sign in the address bar; it then has a window of its own."
+text = "It also works without a network once you have used it. In Chrome and Edge, Save writes your document to its own file; the browser first asks whether WriteThen may change a file that you opened. In Safari and Firefox a page may not do that, and each Save gives you a new copy among your downloads. In Chrome and Edge you can also install the page with the sign in the address bar; it then has a window of its own."
 
 [[extra.platforms]]
 name = "Mac"

@@ -11,7 +11,7 @@ lede = "WriteThen is nog in een vroeg stadium. Bewaar daarom kopieën van docume
 name = "In de browser"
 needs = "Je hoeft niets te installeren"
 links = [{ name = "Open WriteThen", url = "https://oele.github.io/writethen/" }]
-text = "Als je het één keer hebt gebruikt, werkt het ook zonder internet. Een webpagina kan niet over een bestand heen schrijven. Elke keer dat je bewaart, komt er daarom een nieuwe kopie bij je downloads. In Chrome en Edge kun je de pagina installeren met het teken in de adresbalk. WriteThen krijgt dan een eigen venster."
+text = "Als je het één keer hebt gebruikt, werkt het ook zonder internet. In Chrome en Edge bewaart WriteThen je document in zijn eigen bestand. Heb je dat bestand geopend, dan vraagt de browser de eerste keer of WriteThen het mag veranderen. In Safari en Firefox mag een webpagina dat niet. Daar komt er elke keer dat je bewaart een nieuwe kopie bij je downloads. In Chrome en Edge kun je de pagina ook installeren met het teken in de adresbalk. WriteThen krijgt dan een eigen venster."
 
 [[extra.platforms]]
 name = "Mac"
