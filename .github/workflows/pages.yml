@@ -5,7 +5,7 @@ on:
     branches: [main]
   pull_request:
   workflow_dispatch:
-  # The feature list, the pictures and the icon are read from Oele/writethen at build time.
+  # The feature list, the pictures and the icon are read from Oele/writethen's latest release at build time.
   schedule:
     - cron: "53 4 * * *"
 
@@ -32,9 +32,19 @@ jobs:
           tar -xzf zola.tgz zola
           sudo install zola /usr/local/bin/zola
           rm zola zola.tgz
+      # The release that the download page links to, so that the list says what one gets there.
+      - name: Find WriteThen's latest release
+        id: release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag="$(gh release view -R Oele/writethen --json tagName --jq .tagName)"
+          [[ "$tag" =~ ^release-[0-9]+$ ]] || { echo "not a release: $tag"; exit 1; }
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: Oele/writethen
+          ref: ${{ steps.release.outputs.tag }}
           path: _writethen
           fetch-depth: 1
           persist-credentials: false

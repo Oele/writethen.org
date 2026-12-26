@@ -8,8 +8,9 @@ A static site built with [Zola](https://www.getzola.org/) and published on GitHu
 Schibsted Grotesk, SIL Open Font License) are served from `static/fonts/`.
 
 ```sh
-git clone --depth 1 https://github.com/Oele/writethen _writethen   # what is published, never a working copy
-python3 scripts/import-writethen.py _writethen                     # the feature list, the pictures and the icon
+tag=$(gh release view -R Oele/writethen --json tagName --jq .tagName)   # the latest release, which the download page links to
+git clone --depth 1 --branch "$tag" https://github.com/Oele/writethen _writethen
+python3 scripts/import-writethen.py _writethen   # the feature list, the pictures and the icon
 zola serve                                                         # http://127.0.0.1:1111, rebuilt on every change
 ```
 

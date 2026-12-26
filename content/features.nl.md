@@ -5,5 +5,5 @@ template = "features.html"
 slug = "functies"
 
 [extra]
-lede = "Dit is de lijst van WriteThen zelf, die bij elke bouw van deze site opnieuw wordt gelezen: wat iemand die WriteNow kent zou zoeken, en waar het werkt. De functies en toelichtingen staan er in het Engels."
+lede = "Dit is de lijst van WriteThen zelf, zoals die bij de nieuwste uitgave hoort: wat iemand die WriteNow kent zou zoeken, en waar het werkt. In de browser heb je altijd de nieuwste versie, die soms al iets meer kan. De functies en toelichtingen staan er in het Engels."
 +++
