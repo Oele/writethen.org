@@ -30,7 +30,7 @@ Documenten van MacWrite II, Microsoft Works, WordPerfect en Word van vóór 2007
 
 **Versierde lijnen.** Sommige patronen voor horizontale lijnen waren eigen tekenwerk van WriteNow. WriteThen biedt die niet aan. Staat er een in je document, dan zie je hem nog wel.
 
-**Documenten voor Word.** Word breekt regels op zijn eigen manier af. Een regel of een pagina kan daar dus op een andere plaats eindigen. Wat WriteThen voor Word bewaart, is geprobeerd met andere programma’s, zoals LibreOffice, en nog niet met Word zelf.
+**Documenten voor Word.** Word breekt regels op zijn eigen manier af. Een regel of een pagina kan daar dus op een andere plaats eindigen. Wat WriteThen voor Word bewaart, is geprobeerd met Word in de browser en met andere programma’s, zoals LibreOffice, maar nog niet met het programma Word op een Mac of pc.
 
 **Beschadigde bestanden.** Kopieën die via oude diskettes of e-mail zijn gegaan, zijn soms beschadigd. WriteThen laat dan zien wat het kan lezen, of zegt dat het bestand niet open kan.
 

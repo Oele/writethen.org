@@ -29,7 +29,7 @@ It does not open the documents of MacWrite II, Microsoft Works, WordPerfect, or 
 
 **Ornaments in lines.** Some fills for horizontal lines were WriteNow’s own artwork, so WriteThen does not offer them. A document that has one still shows it.
 
-**Documents for Word.** Word has its own way of breaking lines, so a line or a page may end elsewhere there. What WriteThen saves for Word has been tried with other programs, such as LibreOffice, and not yet with Word itself.
+**Documents for Word.** Word has its own way of breaking lines, so a line or a page may end elsewhere there. What WriteThen saves for Word has been tried with Word in the browser and with other programs, such as LibreOffice, but not yet with the Word program on a Mac or a PC.
 
 **Damaged files.** Copies made by way of old disks or e-mail are sometimes damaged. WriteThen then shows what it can read, or says that it cannot open the file.
 
