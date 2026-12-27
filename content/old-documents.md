@@ -21,7 +21,7 @@ A WriteNow 4 document opens as it is. Anything older, or of another kind, opens 
 - **RTF**, which nearly every word processor can write
 - **Plain text**
 
-It does not open the documents of MacWrite II, Microsoft Works, WordPerfect, or Word from before 2007 (.doc). Let another program turn those into .docx first.
+It does not open the documents of MacWrite II, Microsoft Works, WordPerfect, or Word from before 2007 (.doc). Let another program turn those into .docx first. LibreOffice is free and can open most of them.
 
 ## What may look different
 

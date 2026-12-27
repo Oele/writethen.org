@@ -22,7 +22,7 @@ Een document van WriteNow 4 gaat open zoals het is. Iets ouders, of van een ande
 - **RTF**, dat bijna elke tekstverwerker kan maken
 - **Platte tekst**
 
-Documenten van MacWrite II, Microsoft Works, WordPerfect en Word van vóór 2007 (.doc) opent het niet. Laat een ander programma er eerst .docx van maken.
+Documenten van MacWrite II, Microsoft Works, WordPerfect en Word van vóór 2007 (.doc) opent het niet. Laat een ander programma er eerst .docx van maken. LibreOffice is gratis en kan de meeste ervan openen.
 
 ## Wat er anders uit kan zien
 
