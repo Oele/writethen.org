@@ -25,6 +25,7 @@ needs = "Windows 10 or 11, 64-bit Intel or AMD"
 links = [{ name = "Download the installer", file = "WriteThen-windows-x64-setup.exe" }, { name = "Zip, no installation", file = "WriteThen-windows-x64.zip" }]
 text = "The installer needs no administrator. WriteThen is not signed for Windows, so a blue window may come up: *Windows protected your PC*. Choose *More info* there, then *Run anyway*. WriteThen is tested automatically on Windows Server 2025, and has been tried on Windows 11, on a computer with an ARM processor. It has not yet been tried on an ordinary PC with Windows 10 or 11."
 updates = "For a newer version, download the installer here again. WriteThen may stay open while you install it."
+privacy = "WriteThen collects nothing about you. What it keeps on your computer, and what Windows itself may send to Microsoft, is in its [privacy statement](https://github.com/Oele/writethen/blob/main/docs/privacy.md)."
 steps_for = "Do you download it with Edge? Edge holds the installer back at first, because it isn’t commonly downloaded. To get it all the same:"
 steps = [
   "In the list *Downloads*, point at the file with the mouse and click on the three dots.",

@@ -26,6 +26,7 @@ needs = "Windows 10 of 11, 64-bits Intel of AMD"
 links = [{ name = "Download het installatieprogramma", file = "WriteThen-windows-x64-setup.exe" }, { name = "Zip, zonder installatie", file = "WriteThen-windows-x64.zip" }]
 text = "Je hebt geen beheerder nodig om het te installeren. Voor Windows is WriteThen nog niet ondertekend. Daarom kan er een blauw venster komen: *Uw pc wordt beschermd*. Kies daar *Meer informatie* en dan *Toch uitvoeren*. Het is automatisch getest op Windows Server 2025 en geprobeerd op Windows 11, op een computer met een ARM-processor. Op een gewone pc met Windows 10 of 11 is het nog niet geprobeerd."
 updates = "Wil je een nieuwere versie, download het installatieprogramma dan hier opnieuw. WriteThen mag openstaan terwijl je het installeert."
+privacy = "WriteThen verzamelt niets over je. Wat het op je computer bewaart, en wat Windows zelf naar Microsoft kan sturen, staat in de [privacyverklaring](https://github.com/Oele/writethen/blob/main/docs/privacy.md#privacy-in-het-nederlands)."
 steps_for = "Download je met Edge? Dan houdt Edge het installatieprogramma eerst tegen, omdat het niet vaak wordt gedownload. Zo krijg je het toch:"
 steps = [
   "Ga in het lijstje *Downloads* met de muis naar het bestand en klik op de drie puntjes.",
