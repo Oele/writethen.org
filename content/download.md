@@ -4,7 +4,7 @@ description = "WriteThen in the browser and as an application for the Mac, Windo
 template = "download.html"
 
 [extra]
-lede = "WriteThen is still at an early stage, so keep copies of documents you care about. On the Mac and on Linux it can be kept up to date from the computer itself. For Windows, download a newer version here."
+lede = "WriteThen is still at an early stage, so keep copies of documents you care about. From the Microsoft Store it keeps itself up to date; on the Mac and on Linux you can update it from the computer itself."
 
 [[extra.platforms]]
 name = "In the browser"
@@ -22,17 +22,11 @@ updates = "Once a day, WriteThen looks on GitHub for a new version. It tells you
 [[extra.platforms]]
 name = "Windows"
 needs = "Windows 10 or 11, 64-bit Intel or AMD"
-links = [{ name = "Download the installer", file = "WriteThen-windows-x64-setup.exe" }, { name = "Zip, no installation", file = "WriteThen-windows-x64.zip" }]
-text = "The installer needs no administrator. WriteThen is not signed for Windows, so a blue window may come up: *Windows protected your PC*. Choose *More info* there, then *Run anyway*. WriteThen is tested automatically on Windows Server 2025, and has been tried on Windows 11, on a computer with an ARM processor. It has not yet been tried on an ordinary PC with Windows 10 or 11."
-updates = "For a newer version, download the installer here again. WriteThen may stay open while you install it."
+links = [{ name = "Get it from the Microsoft Store", url = "https://apps.microsoft.com/detail/9P1SCS33Z9HW?hl=en-US" }, { name = "Installer", file = "WriteThen-windows-x64-setup.exe" }, { name = "Zip, no installation", file = "WriteThen-windows-x64.zip" }]
+text = "From the Microsoft Store it is free, installs without warnings and gets new versions by itself. On Windows 10 that takes version 2004 or later. Did you install WriteThen from this page before? Get it from the Store, and then remove the older one in the settings of Windows. Your documents, your preferences and the words you taught it stay."
+updates = "You can also do without the Store. The installer needs no administrator, but it isn’t signed, so Edge and Windows warn you. In Edge’s list *Downloads*, click on the three dots at the file and choose *Keep*, then the arrow beside *Delete* and *Keep anyway*. In the blue window *Windows protected your PC*, choose *More info* and then *Run anyway*. For a newer version, download the installer here again."
+tested = "WriteThen is tested automatically on Windows Server 2025, and has been tried on Windows 11, on a computer with an ARM processor. It has not yet been tried on an ordinary PC with Windows 10 or 11."
 privacy = "WriteThen collects nothing about you. What it keeps on your computer, and what Windows itself may send to Microsoft, is in its [privacy statement](https://github.com/Oele/writethen/blob/main/docs/privacy.md)."
-steps_for = "Do you download it with Edge? Edge holds the installer back at first, because it isn’t commonly downloaded. To get it all the same:"
-steps = [
-  "In the list *Downloads*, point at the file with the mouse and click on the three dots.",
-  "Choose *Keep*.",
-  "Edge asks whether you trust the file. Click on the arrow beside *Delete*, so not on *Delete* itself, and choose *Keep anyway*.",
-  "Click on *Open file*. Windows may still warn you after that, in the blue window.",
-]
 
 [[extra.platforms]]
 name = "Linux"

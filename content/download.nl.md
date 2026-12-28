@@ -5,7 +5,7 @@ template = "download.html"
 slug = "download"
 
 [extra]
-lede = "WriteThen is nog in een vroeg stadium. Bewaar daarom kopieën van documenten die belangrijk voor je zijn. Op de Mac en op Linux kun je WriteThen vanaf de computer zelf bijwerken. Voor Windows download je een nieuwere versie hier."
+lede = "WriteThen is nog in een vroeg stadium. Bewaar daarom kopieën van documenten die belangrijk voor je zijn. Uit de Microsoft Store werkt het zichzelf bij. Op de Mac en op Linux kun je het vanaf de computer zelf bijwerken."
 
 [[extra.platforms]]
 name = "In de browser"
@@ -23,17 +23,11 @@ updates = "WriteThen kijkt één keer per dag op GitHub of er een nieuwe versie 
 [[extra.platforms]]
 name = "Windows"
 needs = "Windows 10 of 11, 64-bits Intel of AMD"
-links = [{ name = "Download het installatieprogramma", file = "WriteThen-windows-x64-setup.exe" }, { name = "Zip, zonder installatie", file = "WriteThen-windows-x64.zip" }]
-text = "Je hebt geen beheerder nodig om het te installeren. Voor Windows is WriteThen nog niet ondertekend. Daarom kan er een blauw venster komen: *Uw pc wordt beschermd*. Kies daar *Meer informatie* en dan *Toch uitvoeren*. Het is automatisch getest op Windows Server 2025 en geprobeerd op Windows 11, op een computer met een ARM-processor. Op een gewone pc met Windows 10 of 11 is het nog niet geprobeerd."
-updates = "Wil je een nieuwere versie, download het installatieprogramma dan hier opnieuw. WriteThen mag openstaan terwijl je het installeert."
+links = [{ name = "Haal het uit de Microsoft Store", url = "https://apps.microsoft.com/detail/9P1SCS33Z9HW?hl=nl-NL" }, { name = "Installatieprogramma", file = "WriteThen-windows-x64-setup.exe" }, { name = "Zip, zonder installatie", file = "WriteThen-windows-x64.zip" }]
+text = "In de Microsoft Store is WriteThen gratis. Je krijgt bij het installeren geen waarschuwingen, en nieuwe versies komen vanzelf. Op Windows 10 heb je daarvoor versie 2004 of nieuwer nodig. Had je WriteThen al van deze pagina? Haal het dan uit de Store en verwijder daarna het oude in de instellingen van Windows. Je documenten, je voorkeuren en de woorden die je WriteThen hebt geleerd, blijven staan."
+updates = "Het kan ook zonder de Store. Voor het installatieprogramma heb je geen beheerder nodig, maar het is niet ondertekend. Daarom waarschuwen Edge en Windows. Klik in het lijstje *Downloads* van Edge op de drie puntjes bij het bestand en kies *Behouden*. Klik dan op het pijltje naast *Verwijderen* en kies *Toch behouden*. Komt het blauwe venster *Uw pc wordt beschermd*, kies dan *Meer informatie* en *Toch uitvoeren*. Wil je een nieuwere versie, download het installatieprogramma dan hier opnieuw."
+tested = "WriteThen is automatisch getest op Windows Server 2025 en geprobeerd op Windows 11, op een computer met een ARM-processor. Op een gewone pc met Windows 10 of 11 is het nog niet geprobeerd."
 privacy = "WriteThen verzamelt niets over je. Wat het op je computer bewaart, en wat Windows zelf naar Microsoft kan sturen, staat in de [privacyverklaring](https://github.com/Oele/writethen/blob/main/docs/privacy.md#privacy-in-het-nederlands)."
-steps_for = "Download je met Edge? Dan houdt Edge het installatieprogramma eerst tegen, omdat het niet vaak wordt gedownload. Zo krijg je het toch:"
-steps = [
-  "Ga in het lijstje *Downloads* met de muis naar het bestand en klik op de drie puntjes.",
-  "Kies *Behouden*.",
-  "Edge vraagt of je het bestand vertrouwt. Klik op het pijltje naast *Verwijderen*, dus niet op *Verwijderen* zelf, en kies *Toch behouden*.",
-  "Klik op *Bestand openen*. Windows kan daarna nog waarschuwen, in het blauwe venster.",
-]
 
 [[extra.platforms]]
 name = "Linux"
